@@ -1,0 +1,17 @@
+{
+ "name": "uc_g3d_octree",
+ "group": "UNSUP_C",
+ "stage": "S-run",
+ "verdict": "pass",
+ "reason": "AUROC above 0.6",
+ "metric": "per-point change AUROC",
+ "value": 0.9128,
+ "chance": 0.5,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.001,
+ "gpu": "-1",
+ "seed": 777,
+ "date": "2026-12-21 08:14",
+ "notes": "Octree occupancy change at 3 levels (0.2 / 0.4 / 0.8 m voxels); score = number of levels where the point's voxel is empty in the reference; 10 scans, 43838 changed / 193838 evaluated points, 3 s; seed 777"
+}
